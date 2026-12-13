@@ -1,5 +1,5 @@
 {
-    "name": "ecommit/doctrine-entities-generator-bundle",
+    "name": "e-commit/doctrine-entities-generator-bundle",
     "description": "Generate Doctrine ORM entities.",
     "keywords": ["doctrine", "entity", "generator", "getter", "setter", "symfony-bundle"],
     "type": "library",
@@ -41,6 +41,9 @@
         "symfony/twig-bundle": "^7.4|^8.1",
         "symfony/type-info": "^7.4|^8.1",
         "twig/twig": "^3.21"
+    },
+    "replace": {
+        "ecommit/doctrine-entities-generator-bundle": "self.version"
     },
     "require-dev": {
         "doctrine/dbal": "^3.8.2|^4.0",

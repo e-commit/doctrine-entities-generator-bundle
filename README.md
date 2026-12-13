@@ -12,8 +12,11 @@ methods for Doctrine ORM entities.
 Install the bundle with Composer : In your project directory, execute the following command :
 
 ```bash
-$ composer require ecommit/doctrine-entities-generator-bundle
+$ composer require e-commit/doctrine-entities-generator-bundle
 ```
+
+> **_NOTE:_** Before version 4.1.0, this package was named `ecommit/doctrine-entities-generator-bundle` (same code and PHP
+> namespace): replace it with `e-commit/doctrine-entities-generator-bundle` in your `composer.json`.
 
 Enable the bundle in the `config/bundles.php` file for your project :
 
