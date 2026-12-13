@@ -4,3 +4,5 @@ composer.lock
 .phpunit.result.cache
 tests/App/var/
 vendor/
+/tests/App/config/reference.php
+/tests/App/config/schema.json
